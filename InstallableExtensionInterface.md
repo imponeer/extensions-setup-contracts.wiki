@@ -11,6 +11,33 @@ Extension that must implement all classes that supplies data for setup step
 
 | Name | Description |
 |------|-------------|
+|[getExtensionInfo](#installableextensioninterfacegetextensioninfo)|Gets extension info|
 
 
+
+
+### InstallableExtensionInterface::getExtensionInfo
+
+**Description**
+
+```php
+public getExtensionInfo (void)
+```
+
+Gets extension info
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`\ExtensionInfoInterface`
+
+
+
+
+<hr />
 
